@@ -57,5 +57,3 @@ Database name: `academic_lite`
 - `practice.sql` – SQL practice queries
 - `data/` – CSV datasets
 - `test_data.py` – Dataset validation
-
-**Note:** All data is synthetic. Attendance below 75% and marks below 40 are illustrative academic thresholds.
